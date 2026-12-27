@@ -2,7 +2,6 @@ bin/
 obj/
 dist/
 *.zip
-!releases/*.zip
 .vs/
 .vscode/
 *.user
