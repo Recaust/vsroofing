@@ -1,0 +1,13 @@
+{
+    "type": "code",
+    "modid": "vsroofing",
+    "name": "VS Roofing Mod",
+    "authors": [
+        "tui_smuggler"
+    ],
+    "description": "Gridless roof crafting/building system with dynamic slopes and corners.",
+    "version": "2.1.2",
+    "dependencies": {
+        "game": "1.22.0"
+    }
+}

@@ -1,0 +1,13 @@
+[
+    {
+      "file": "game:config/remaps.json",
+      "op": "add",
+      "path": "/vsroofing:v2.0.0",
+      "value": [
+          "/bir remapq vsroofing:roof-filled-north vsroofing:roof-north force",
+          "/bir remapq vsroofing:roof-filled-east vsroofing:roof-east force",
+          "/bir remapq vsroofing:roof-filled-south vsroofing:roof-south force",
+          "/bir remapq vsroofing:roof-filled-west vsroofing:roof-west force",
+      ]
+    }
+]

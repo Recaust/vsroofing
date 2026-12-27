@@ -1,0 +1,26 @@
+[
+    {
+		"op": "addeach",
+		"path": "/attributes/Frames/stick/Offhand/Material/Code/-",
+		"file": "vsroofing:blocktypes/roof.json",
+		"value": [
+			"primitivesurvival:cordage"
+		]
+	},
+    {
+		"op": "addeach",
+		"path": "/attributes/Frames/bamboo/Offhand/Material/Code/-",
+		"file": "vsroofing:blocktypes/roof.json",
+		"value": [
+			"primitivesurvival:cordage"
+		]
+	},
+    {
+		"op": "addeach",
+		"path": "/attributes/Frames/firewood/Offhand/Material/Code/-",
+		"file": "vsroofing:blocktypes/roof.json",
+		"value": [
+			"primitivesurvival:cordage"
+		]
+	}
+]

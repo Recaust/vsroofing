@@ -1,0 +1,8 @@
+[
+    {
+      "file": "floralzonescircumborealregion:itemtypes/resources/plank.json",
+      "op": "addmerge",
+      "path": "/behaviors",
+      "value": [{ "name": "vsroofing.PlaceFrame", "properties": { "primary": "rafterbeam" } }]
+    }
+]
